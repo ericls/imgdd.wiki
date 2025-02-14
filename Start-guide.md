@@ -19,11 +19,11 @@ Postgresql and redis related configs are required.
 
 ### Config storage backend
 
-A storage backend needs to be configured before people can upload files. Currently it supports S3 compatible sotrage, with posix file system support comming soon.
+A storage backend needs to be configured before people can upload files. Currently it supports S3 compatible sotrage, file system storage, with other support comming soon.
 
 The program can use storage backends configured either in the config file or in database, but not both.
-Storing the storage configs in the config file makes it easier to run multiple nodes that needs access to the same buckets. 
-Storing the storage configs in the db is easier for single node usage and as it can be configured through the UI. (You'll need `site_owner` role to access the config page, see [Assign user to site_owner role](#assign-user-to-site_owner-role))
+Storing the storage configs in the config file makes it easier to run multiple nodes that needs access to the same storage systems. 
+Storing the storage configs in the db is easier for single node deployment and as it can be configured through the UI. (You'll need `site_owner` role to access the config page, see [Assign user to site_owner role](#assign-user-to-site_owner-role))
 
 ## Create database tables
 
