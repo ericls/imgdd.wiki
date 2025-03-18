@@ -11,7 +11,7 @@ You can get the program in one of the three ways:
 - Build it yourself. 
 
 ## Configuration
-You can run the `gen-config` to generate an empty copy of config file with comments. You can then use `-c <config_toml_file_path>` to load it.
+You can run the `gen-config` command to generate an empty copy of config file with comments. You can then use `-c <config_toml_file_path>` to load it.
 
 > In docker builds, `/app/config.toml` will be automatically loaded if it exists and no other `-c` values are sepcified. 
 
@@ -19,7 +19,7 @@ Postgresql and redis related configs are required.
 
 ### Config storage backend
 
-A storage backend needs to be configured before people can upload files. Currently it supports S3 compatible sotrage, file system storage, WebDAV storage, with other support comming later. Feel free to suggest new storage supports.
+A storage backend needs to be configured before people can upload files. Currently it supports S3 compatible sotrage, file system storage, WebDAV storage, with other support comming later. Feel free to open PRs for new storage backends.
 
 The program can use storage backends configured either in the config file or in database, but not both.
 Storing the storage configs in the config file makes it easier to run multiple nodes that needs access to the same storage systems. 
